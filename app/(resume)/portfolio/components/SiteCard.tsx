@@ -41,7 +41,7 @@ function SiteCard({ site }: Props) {
                 <section className="flex flex-wrap justify-center gap-2 mt-4">
                 {site?.demoLink && (
                     <Button asChild variant="secondary">
-                        <Link href={site.demoLink}>
+                        <Link href={site.demoLink} target='_blank'>
                             View demo
                         </Link>
                     </Button>

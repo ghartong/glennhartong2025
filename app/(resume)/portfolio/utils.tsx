@@ -20,6 +20,23 @@ export const sites = [
         ]
     },
     {
+        id: 16,
+        name: 'Realtime Dashboard with AI Augmentation',
+        demoLink: 'https://realtime-dashboard-kappa.vercel.app/',
+        externalLink: 'https://github.com/ghartong/realtime-dashboard',
+        externalLinkText: 'View on GitHub',
+        shortDesc: 'A real-time data visualization dashboard built with modern React and TypeScript. Watch your metrics come alive with live updates, beautiful charts, and a responsive sidebar interface.',
+        longDesc: 'I built this to demonstrate senior level React skills: state management, real-time data, API integration, performance optimization, and practical AI augmentation – all production grade.',
+        tech: [
+            'Frontend: React 19, TypeScript, Vite',
+            'Styling: Tailwind CSS, shadcn/ui components',
+            'Charts: Recharts',
+            'State: Zustand, TanStack Query',
+            'Build: Vite (ESM, fast bundling)',
+            'AI Augmentation: OpenRouter (Claude 3.5 Haiku)',
+        ]
+    },
+    {
         id: 15,
         name: 'First Flutter App',
         demoLink: '',
@@ -30,6 +47,31 @@ export const sites = [
         tech: [
             'Flutter',
             'Dart'
+        ]
+    },
+    {
+        id: 17,
+        name: 'RVshare.com (SR Engineer)',
+        demoLink: '',
+        externalLink: 'https://rvshare.com',
+        externalLinkText: 'RVshare.com',
+        shortDesc: 'React and NextJS codebase for a large eCommerce site',
+        longDesc: `As a Senior Software Engineer at RVshare, I contributed to the development and maintenance of the company's React and NextJS codebase. This involved implementing new features, optimizing performance, and ensuring a seamless user experience for our customers. I collaborated with cross-functional teams to deliver high-quality solutions that supported the growth and success of RVshare's online platform.`,
+        tech: [
+            'React',
+            'NextJS'
+        ]
+    },
+    {
+        id: 18,
+        name: 'Signet Jewelers (Software Engineer)',
+        demoLink: '',
+        externalLink: '',
+        externalLinkText: '',
+        shortDesc: 'React application for a in-store iOS app',
+        longDesc: `As a Software Engineer at Signet Jewelers, I contributed to the development and maintenance of the company's iOS application for in-store sales. This involved implementing new features, optimizing performance, and ensuring a seamless user experience for our sales team. I collaborated with cross-functional teams to deliver high-quality solutions.`,
+        tech: [
+            'React',
         ]
     },
     {
@@ -192,31 +234,31 @@ export const sites = [
             'MS Access'
         ]
     },
-    {
-        id: 13,
-        name: 'Flower Garden Playhouse',
-        demoLink: '',
-        externalLink: '',
-        externalLinkText: '',
-        shortDesc: 'This site is no longer available',
-        longDesc: '2012 - Daycare website with authentication and CMS pages.',
-        tech: [
-            'ColdFusion',
-            'MySQL'
-        ]
-    },
-    {
-        id: 14,
-        name: 'Ranch City',
-        demoLink: '',
-        externalLink: '',
-        externalLinkText: '',
-        shortDesc: 'This site is no longer the one I built',
-        longDesc: '2014 - eCom site originally built in ColdFusion. Dynamically generated XML used to connect to UPS.com for rates and address validation. CMS pages.',
-        tech: [
-            'ColdFusion',
-            'MS Access',
-            'XML'
-        ]
-    },
+    // {
+    //     id: 13,
+    //     name: 'Flower Garden Playhouse',
+    //     demoLink: '',
+    //     externalLink: '',
+    //     externalLinkText: '',
+    //     shortDesc: 'This site is no longer available',
+    //     longDesc: '2012 - Daycare website with authentication and CMS pages.',
+    //     tech: [
+    //         'ColdFusion',
+    //         'MySQL'
+    //     ]
+    // },
+    // {
+    //     id: 14,
+    //     name: 'Ranch City',
+    //     demoLink: '',
+    //     externalLink: '',
+    //     externalLinkText: '',
+    //     shortDesc: 'This site is no longer the one I built',
+    //     longDesc: '2014 - eCom site originally built in ColdFusion. Dynamically generated XML used to connect to UPS.com for rates and address validation. CMS pages.',
+    //     tech: [
+    //         'ColdFusion',
+    //         'MS Access',
+    //         'XML'
+    //     ]
+    // },
 ];
